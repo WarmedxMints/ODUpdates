@@ -1,9 +1,18 @@
 {
   "PatchNotes": [
-    "Crash when opening the context menu in a textbox",
-    "Market details missing from CAPI event at stations"
+    "Added an option to select sidebar buttons and open views in an additional window",
+    "You'll find a new button/view adder view where you can select which sidebar buttons are displayed and open them in an additional window",
+    "Added Exploration View",
+    "This includes the functionality of OD Explorer and brings it to OD Elite Tracker",
+    "Added Exploration and Exobiology Notifications",
+    "Added a progress bar to the loading view",
+    "Added a tray icon and an option to minimise the application to the tray",
+    "Made sidebar expandable to show view names",
+    "Added bodies, exobiology, and game route overlays",
+    "Updated Spansh API",
+    "Bug fixes",
   ],
-  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.5.34.1",
- "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.5.34.1/ODEliteTracker_v1.5.34.1.exe",
-  "Version": "1.5.34.1"
+  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.6.0,
+ "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.6.0/ODEliteTracker_v1.6.0.exe",
+  "Version": "1.6.0"
 }
