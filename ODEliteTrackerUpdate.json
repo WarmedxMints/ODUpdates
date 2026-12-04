@@ -1,7 +1,7 @@
 {
   "PatchNotes": [
     "Bug Fix - Coloured Image icons showing original image behind",
-    "Added some font options".
+    "Added some font options",
     "Added CAPI callback page",
     "Added Database optimisations",
     "Note - existing users may notice a delayed startup and closing of the application while optimisations are applied on the first run of this update.",
