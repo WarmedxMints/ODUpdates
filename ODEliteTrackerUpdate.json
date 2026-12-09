@@ -1,12 +1,15 @@
 {
   "PatchNotes": [
-    "Bug Fix - Coloured Image icons showing original image behind",
-    "Added some font options",
-    "Added CAPI callback page",
-    "Added Database optimisations",
-    "Note - existing users may notice a delayed startup and closing of the application while optimisations are applied on the first run of this update.",
+    "Added EDDN support",
+    "Added EDSM support",
+    "Added Inara support",
+    "Added Screenshot Conversion",
+    "Added Keybinds manager",
+    "Added Tools View",
+    "Added Biological Scan Radar Overlay",
+    "Updated some UI icons",
   ],
-  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.6.1",
-  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.6.1/ODEliteTracker_v1.6.1.exe",
-  "Version": "1.6.1"
+  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.6.2",
+  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.6.2/ODEliteTracker_v1.6.2.exe",
+  "Version": "1.6.2"
 }
