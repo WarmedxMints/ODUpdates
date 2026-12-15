@@ -1,8 +1,8 @@
 {
   "PatchNotes": [
-    "Added 2D & 3D Boxel Maps to the Exploration View",
+    "Added a read-only web server",
   ],
-  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.6.3",
-  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.6.3/ODEliteTracker_v1.6.3.exe",
-  "Version": "1.6.3"
+  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.6.4",
+  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.6.3/ODEliteTracker_v1.6.4.exe",
+  "Version": "1.6.4"
 }
