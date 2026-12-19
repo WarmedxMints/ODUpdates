@@ -1,8 +1,11 @@
 {
   "PatchNotes": [
-    "Added a read-only web server",
+    "Added potential green gas giant notification",
+    "Added option to auto-copy the next undiscovered system in the boxel map",
+    "Added a catch in the 3D boxel map for Linux users without the relevant direct 11 install.",
+    "Web server now only loads stores it is using",
   ],
-  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.6.4",
-  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.6.4/ODEliteTracker_v1.6.4.exe",
-  "Version": "1.6.4"
+  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.6.5",
+  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.6.5/ODEliteTracker_v1.6.5.exe",
+  "Version": "1.6.5"
 }
