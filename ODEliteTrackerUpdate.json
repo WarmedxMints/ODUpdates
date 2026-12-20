@@ -1,11 +1,11 @@
 {
   "PatchNotes": [
-    "Added potential green gas giant notification",
-    "Added option to auto-copy the next undiscovered system in the boxel map",
-    "Added a catch in the 3D boxel map for Linux users without the relevant direct 11 install.",
-    "Web server now only loads stores it is using",
+    "Added History View - The history view has logs of journal events, the application log, and a notification log",
+    "Added Engineering View.  The engineering view includes: Ship Wishlist, Ship Editor, Ship Materials, Ship Engineers, Foot Wishlist, Foot Materials, Foot Engineers",
+    "Replaced Segoe MDL2 Assets with geometry icons so they display on Linux",
+    "Restricted folder path textbox for growing too long in screenshot settings",
   ],
-  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.6.5",
-  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.6.5/ODEliteTracker_v1.6.5.exe",
-  "Version": "1.6.5"
+  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.7.0",
+  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.7.0/ODEliteTracker_v1.7.0.exe",
+  "Version": "1.7.0"
 }
