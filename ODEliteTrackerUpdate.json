@@ -1,11 +1,9 @@
 {
   "PatchNotes": [
-    "Added History View - The history view has logs of journal events, the application log, and a notification log",
-    "Added Engineering View.  The engineering view includes: Ship Wishlist, Ship Editor, Ship Materials, Ship Engineers, Foot Wishlist, Foot Materials, Foot Engineers",
-    "Replaced Segoe MDL2 Assets with geometry icons so they display on Linux",
-    "Restricted folder path textbox for growing too long in screenshot settings",
+    "Added outfitting/3 schema",
+    "Updated GGG prediction parameters",
   ],
-  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.7.0",
-  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.7.0/ODEliteTracker_v1.7.0.exe",
-  "Version": "1.7.0"
+  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.7.1",
+  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.7.1/ODEliteTracker_v1.7.1.exe",
+  "Version": "1.7.1"
 }
