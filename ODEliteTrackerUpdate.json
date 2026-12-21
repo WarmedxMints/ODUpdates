@@ -1,9 +1,8 @@
 {
   "PatchNotes": [
-    "Added outfitting/3 schema",
-    "Updated GGG prediction parameters",
+    "Bug fix - Debug configuration being used for builds in a DLL",
   ],
-  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.7.1",
-  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.7.1/ODEliteTracker_v1.7.1.exe",
-  "Version": "1.7.1"
+  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.7.2",
+  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.7.2/ODEliteTracker_v1.7.2.exe",
+  "Version": "1.7.2"
 }
