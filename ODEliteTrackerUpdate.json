@@ -1,8 +1,10 @@
 {
   "PatchNotes": [
-    "Bug fix - Debug configuration being used for builds in a DLL",
+    "Added squadron perk boost toggle to massacre and trade views",
+    "Added time periods to colonisation build stats",
+    "Bug fix - Popout windows flickering when Windows scaling is not 100%"
   ],
-  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.7.2",
-  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.7.2/ODEliteTracker_v1.7.2.exe",
-  "Version": "1.7.2"
+  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.7.3",
+  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.7.3/ODEliteTracker_v1.7.3.exe",
+  "Version": "1.7.3"
 }
