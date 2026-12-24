@@ -1,10 +1,8 @@
 {
   "PatchNotes": [
-    "Added squadron perk boost toggle to massacre and trade views",
-    "Added time periods to colonisation build stats",
-    "Bug fix - Popout windows flickering when Windows scaling is not 100%"
+    "Bug fix - Trade missions view stuck on loading with no active trade missions"
   ],
-  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.7.3",
-  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.7.3/ODEliteTracker_v1.7.3.exe",
-  "Version": "1.7.3"
+  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/1.7.4",
+  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/1.7.4/ODEliteTracker_v1.7.4.exe",
+  "Version": "1.7.4"
 }
