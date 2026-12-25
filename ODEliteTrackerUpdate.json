@@ -1,18 +1,14 @@
 {
   "PatchNotes": [
-    "Back up %LocalAppData%\\ODEliteTracker first if you may want to go back to version 1",
-    "Added Colony Planner, System Map and Commander Logs views",
-    "Added Colonisation Route Finder",
-    "Added Exploration Statistics",
-    "Added custom themes, fonts and font sizes",
-    "Added five languages (first drafts)",
-    "Added links for sharing ship builds",
-    "More control over EDSM and Inara uploads",
-    "Faster Exploration view",
-    "Updated to .NET 10",
-    "Bug fixes - See the release page for the full list"
+    "Updating from version 1? Back up %LocalAppData%\\ODEliteTracker first if you may want to go back",
+    "All views now fit a portrait monitor",
+    "Added three and four way horizontal layouts to the Exploration view",
+    "Bug fix - Exploration horizontal split always showing the current system",
+    "Bug fix - Exploration three way split right changing the wrong panel",
+    "Bug fix - Powerplay progress showing a huge percentage",
+    "Bug fix - Indents in the Exploration tree view"
   ],
-  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/2.0.0",
-  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/2.0.0/ODEliteTracker_v2.0.0.exe",
-  "Version": "2.0.0"
+  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/2.0.1",
+  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/2.0.1/ODEliteTracker_v2.0.1.exe",
+  "Version": "2.0.1"
 }
