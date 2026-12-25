@@ -1,9 +1,11 @@
 {
   "PatchNotes": [
-    "Updates to journal reader for operations update",
-    "Updates to CSV parser",
+    "Final version - OD Explorer has been replaced by OD Elite Tracker",
+    "Added a link to OD Elite Tracker",
+    "Added a notification for large rocky bodies",
+    "Notification offsets can now be typed in"
   ],
-  "Url": "https://github.com/WarmedxMints/OD-Explorer/releases/tag/v2.0.15",  
-  "FileUrl": "https://github.com/WarmedxMints/OD-Explorer/releases/download/v2.0.15/ODExplorerSetup_v2.0.15.exe",
-  "Version": "2.0.15"
+  "Url": "https://github.com/WarmedxMints/OD-Explorer/releases/tag/v2.0.16",
+  "FileUrl": "https://github.com/WarmedxMints/OD-Explorer/releases/download/v2.0.16/ODExplorerSetup_v2.0.16.exe",
+  "Version": "2.0.16"
 }
