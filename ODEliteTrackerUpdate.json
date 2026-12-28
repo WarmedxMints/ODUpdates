@@ -1,14 +1,23 @@
 {
   "PatchNotes": [
     "Updating from version 1? Back up %LocalAppData%\\ODEliteTracker first if you may want to go back",
-    "All views now fit a portrait monitor",
-    "Added three and four way horizontal layouts to the Exploration view",
-    "Bug fix - Exploration horizontal split always showing the current system",
-    "Bug fix - Exploration three way split right changing the wrong panel",
-    "Bug fix - Powerplay progress showing a huge percentage",
-    "Bug fix - Indents in the Exploration tree view"
+    "Added a Codex tab to Exo Data with the conditions, colours and regions for every species, the nearest known finds and a map",
+    "Added predictions and checklist entries for the Horizons species, such as Brain Trees and Anemones",
+    "Added Mark Finds to the exobiology checklist, for finds that are missing from your journals",
+    "Unlikely species are now hidden until mapping confirms the genus, and no longer count towards a body's value",
+    "Added a Worth Visiting tab, a route planner and a summary of what is left to do to the System Map",
+    "Added distance rings to the orrery",
+    "Added a Modifications tab to Engineering, to look up what each modification and experimental effect does",
+    "Redesigned the Ship and Foot Engineers tabs, with unlock steps and how to raise rank",
+    "Added an option in Settings to send the journal events you choose to your own server",
+    "Estimated Carto Value is now closer to what sales pay, and also shows the value on a fleet carrier",
+    "Bug fix - Some species not being predicted, or having the wrong value",
+    "Bug fix - Exobiology and carto totals being too low while following a plotted route",
+    "Bug fix - Possible crash in Colonisation when buying commodities",
+    "Bug fix - Live events being missed and commander lists not updating after scanning a directory",
+    "Many more changes and bug fixes, listed on the release page"
   ],
-  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/2.0.1",
-  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/2.0.1/ODEliteTracker_v2.0.1.exe",
-  "Version": "2.0.1"
+  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/2.1.0",
+  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/2.1.0/ODEliteTracker_v2.1.0.exe",
+  "Version": "2.1.0"
 }
