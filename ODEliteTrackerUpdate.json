@@ -1,23 +1,23 @@
 {
   "PatchNotes": [
     "Updating from version 1? Back up %LocalAppData%\\ODEliteTracker first if you may want to go back",
-    "Added a Codex tab to Exo Data with the conditions, colours and regions for every species, the nearest known finds and a map",
-    "Added predictions and checklist entries for the Horizons species, such as Brain Trees and Anemones",
-    "Added Mark Finds to the exobiology checklist, for finds that are missing from your journals",
-    "Unlikely species are now hidden until mapping confirms the genus, and no longer count towards a body's value",
-    "Added a Worth Visiting tab, a route planner and a summary of what is left to do to the System Map",
-    "Added distance rings to the orrery",
-    "Added a Modifications tab to Engineering, to look up what each modification and experimental effect does",
-    "Redesigned the Ship and Foot Engineers tabs, with unlock steps and how to raise rank",
-    "Added an option in Settings to send the journal events you choose to your own server",
-    "Estimated Carto Value is now closer to what sales pay, and also shows the value on a fleet carrier",
-    "Bug fix - Some species not being predicted, or having the wrong value",
-    "Bug fix - Exobiology and carto totals being too low while following a plotted route",
-    "Bug fix - Possible crash in Colonisation when buying commodities",
-    "Bug fix - Live events being missed and commander lists not updating after scanning a directory",
-    "Many more changes and bug fixes, listed on the release page"
+    "The first time you start and close the app may take a little longer, while the database is made smaller",
+    "Added a Tech Brokers tab to Engineering, with your unlocks, what each one takes and who sells what you need",
+    "Added a Guardian Sites tab to Engineering, with where to go for blueprints and parts",
+    "Tech broker unlocks and purchases can now be added to the ship wishlist",
+    "Added a Collisions tab to the System Map, showing when bodies will pass through each other",
+    "The System Map and Colony Planner now use saved scans from all your commanders, however old",
+    "Added an Influence tab to the BGS view, with a chart of how each faction's influence has changed",
+    "Added an import from OD Explorer, for journals that are no longer in your journal folder",
+    "The first scan of your journals is now up to 7 times faster",
+    "Added Compact Database and Rescan All Logs buttons to Settings",
+    "Links to ship builds and colony plans are now short",
+    "Added Session and Statistics pages to the web server",
+    "Improved the German translation, thanks to a native speaker",
+    "Bug fix - Some journal entries being saved twice, or missed. Use Rescan All Logs to put right any you already have",
+    "More changes are listed on the release page"
   ],
-  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/2.1.0",
-  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/2.1.0/ODEliteTracker_v2.1.0.exe",
-  "Version": "2.1.0"
+  "Url": "https://github.com/WarmedxMints/ODEliteTracker/releases/tag/2.2.0",
+  "FileUrl": "https://github.com/WarmedxMints/ODEliteTracker/releases/download/2.2.0/ODEliteTracker_v2.2.0.exe",
+  "Version": "2.2.0"
 }
